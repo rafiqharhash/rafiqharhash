@@ -30,11 +30,29 @@ I build full-stack web applications end to end, from the React interface to the 
 
 ## Tech Stack
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,java,py,c,cpp,cs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,java,py,c,cpp,cs&theme=light" /><img alt="Languages: TypeScript, JavaScript, Java, Python, C, C++, C#" src="https://skillicons.dev/icons?i=ts,js,java,py,c,cpp,cs&theme=light" height="36" /></picture><br/>TypeScript · JavaScript · Java · Python · C/C++ · C# |
-| **Web & Backend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind&theme=light" /><img alt="Web and backend: React, Next.js, Node.js, Express.js, HTML, CSS, Tailwind CSS" src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind&theme=light" height="36" /></picture><br/>React · Next.js · Node.js · Express.js · REST APIs · HTML · CSS · Tailwind CSS |
-| **Data & Tooling** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,prisma,sqlite,git,github&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,prisma,sqlite,git,github&theme=light" /><img alt="Data and tooling: MongoDB, MySQL, Prisma, SQLite, Git, GitHub" src="https://skillicons.dev/icons?i=mongodb,mysql,prisma,sqlite,git,github&theme=light" height="36" /></picture><br/>MongoDB (Mongoose) · MySQL · Prisma · SQLite · Git & GitHub · JWT authentication |
+<div align="left">
+  <p><strong>Languages</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" /> <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" title="Java" /> <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" title="C" /> <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" title="C++" /> <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" title="C#" />
+  </p>
+  <p>TypeScript · JavaScript · Java · Python · C/C++ · C#</p>
+</div>
+
+<div align="left">
+  <p><strong>Web &amp; Backend</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express.js" title="Express.js" /> <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML" /> <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS" /> <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+  </p>
+  <p>React · Next.js · Node.js · Express.js · REST APIs · HTML · CSS · Tailwind CSS</p>
+</div>
+
+<div align="left">
+  <p><strong>Data &amp; Tooling</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" title="MongoDB" /> <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL" /> <img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Prisma" title="Prisma" /> <img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite" title="SQLite" /> <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" />
+  </p>
+  <p>MongoDB (Mongoose) · MySQL · Prisma · SQLite · Git &amp; GitHub · JWT authentication</p>
+</div>
 
 ## Projects
 
